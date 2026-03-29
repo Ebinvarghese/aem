@@ -165,7 +165,7 @@
     "raw-loader": "^0.5.1",
     "rxjs-marbles": "^5.0.2",
     "sass-loader": "^7.1.0",
-    "size-limit": "^0.21.1",
+    "size-limit": "^12.0.1",
     "sonarqube-scanner": "^2.1.2",
     "source-map-loader": "^0.2.4",
     "stylelint": "^10.0.0",
@@ -176,7 +176,7 @@
     "tslint": "^5.12.1",
     "tslint-config-prettier": "^1.17.0",
     "typescript": "~3.4.1",
-    "webpack": "^4.28.4",
+    "webpack": "^5.105.4",
     "webpack-cli": "^3.2.1",
     "webpack-merge": "^4.2.1",
     "webpack-stats-plugin": "^0.2.1"
