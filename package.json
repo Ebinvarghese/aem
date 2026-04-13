@@ -157,7 +157,7 @@
     "jest-environment-jsdom-global": "^1.1.0",
     "jest-preset-angular": "^6.0.2",
     "jsdom": "^13.1.0",
-    "lint-staged": "^8.1.0",
+    "lint-staged": "^16.4.0",
     "node-sass": "^4.11.0",
     "postcss-loader": "^3.0.0",
     "prettier": "^1.15.3",
